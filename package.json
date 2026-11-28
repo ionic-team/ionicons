@@ -57,12 +57,10 @@
     "test.e2e": "playwright test",
     "test.e2e.install": "playwright install && playwright install-deps"
   },
-  "dependencies": {
-    "@stencil/core": "^4.43.5"
-  },
   "devDependencies": {
     "@axe-core/playwright": "^4.12.1",
     "@playwright/test": "^1.61.1",
+    "@stencil/core": "^4.43.5",
     "@types/fs-extra": "^11.0.4",
     "@types/jest": "^30.0.0",
     "@types/node": "^22.15.3",
